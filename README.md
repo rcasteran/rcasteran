@@ -1,6 +1,6 @@
 ## Régis CASTERAN – Systems Engineering Consultant
 
-<img src="photo.jpg" alt="Portrait of Régis CASTERAN" width="200" align="left" hspace="20">
+<img src="photo.jpg" alt="Portrait of Régis CASTERAN" width="130" align="left" hspace="10">
 
 Régis CASTERAN joined KAIZEN SOLUTIONS in early 2022 as a Systems Engineering Consultant, after more than 20 years of experience in software systems engineering in the telecommunications, automotive and public transport sectors.
 
@@ -46,4 +46,4 @@ Régis CASTERAN est le propriétaire du [framework 3SE](https://www.3se.info/), 
 </details>
 
 ---
-![CC_BY-ND](CC_BY-ND.png)
+<img src="CC_BY-ND.png" alt="cc-by-nd" width="130" align="left" hspace="10">
