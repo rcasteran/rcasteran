@@ -18,7 +18,7 @@ Certified in requirements engineering by the IREB, in advanced MBSE methods with
 
 Régis CASTERAN is the owner of the [3SE framework](https://www.3se.info/), an engineering framework that unifies System Engineering, Safety Engineering, and Security Engineering under a single, coherent language and methodology.
 
-- **A shared language:** the [3SE Ontology](https://www.3se.info/3se-onto/) is a formal, shared vocabulary that aligns concepts across system, safety, and security engineering. It maps each 3SE term to its closest counterparts in referenced standards such as ISO/IEC/IEEE 15288, ISO 26262 and ISO/SAE 21434 ([source](https://github.com/3se-framework/3se-onto)).
+- **A shared language:** the [3SE Ontology](https://www.3se.info/3se-onto/) is a formal, shared vocabulary that aligns concepts across system, safety, and security engineering. It maps each 3SE term to its closest counterparts in referenced standards such as ISO/IEC/IEEE 15288, ISO 26262 and ISO/SAE 21434.
 - **A method:** one chain of analyses, run role by role, from stakeholder goals to a validated, risk-assessed system.
 
 <details>
@@ -40,8 +40,8 @@ Certifié en ingénierie des exigences par l’IREB, en méthodes avancées en M
 
 Régis CASTERAN est le propriétaire du [framework 3SE](https://www.3se.info/), un cadre d’ingénierie qui unifie l’ingénierie des systèmes, l’ingénierie de la sûreté et l’ingénierie de la sécurité autour d’un langage et d’une méthodologie uniques et cohérents.
 
-- **Un langage commun :** l’[ontologie 3SE](https://www.3se.info/3se-onto/) est un vocabulaire formel et partagé qui aligne les concepts de l’ingénierie des systèmes, de la sûreté et de la sécurité. Elle met chaque terme 3SE en correspondance avec ses équivalents les plus proches dans des normes de référence telles que l’ISO/IEC/IEEE 15288, l’ISO 26262 et l’ISO/SAE 21434 ([source](https://github.com/3se-framework/3se-onto)).
-- **Une méthode :** une chaîne d’analyses, menées rôle par rôle, depuis les objectifs des parties prenantes jusqu’à un système validé dont les risques sont évalués.
+- **Un langage commun :** l’[ontologie 3SE](https://www.3se.info/3se-onto/) est un vocabulaire formel et partagé qui aligne les concepts de l’ingénierie des systèmes, de la sûreté et de la sécurité. Elle met chaque terme 3SE en correspondance avec ses équivalents les plus proches dans des normes de référence telles que l’ISO/IEC/IEEE 15288, l’ISO 26262 et l’ISO/SAE 21434.
+- **Une méthode :** une chaîne d’analyses, menées "rôle par rôle", depuis les objectifs des parties prenantes jusqu’à un système validé dont les risques sont évalués.
 
 </details>
 
